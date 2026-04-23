@@ -1,0 +1,35 @@
+# FastAPI backend
+fastapi
+uvicorn
+pydantic
+
+# Environment variables
+python-dotenv
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-huggingface
+langchain-ollama
+langchain-text-splitters
+
+# Embeddings & NLP models
+sentence-transformers
+transformers
+torch
+
+# Vector database
+faiss-cpu
+
+# PDF loading
+pypdf
+
+# HTTP requests (used in Airflow trigger)
+requests
+
+# Airflow (DAG scheduling)
+apache-airflow
+#pip install apache-airflow --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.9.3/constraints-3.10.txt"
+
+# Optional but commonly required by LangChain loaders
+tiktoken
